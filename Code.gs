@@ -2,7 +2,7 @@
 // 1) Google Cloud Console'da OAuth Client ID (Web) yarating va quyiga qo'ying.
 // 2) Deploy → Web app: Execute as = Me, Who has access = Anyone.
 // Kirish faqat Google tokeni orqali tekshiriladi. Skript egasi = admin, qolganlari "Users" varag'idagi ro'yxat bo'yicha.
-const CLIENT_ID = 'PASTE_GOOGLE_CLIENT_ID.apps.googleusercontent.com';
+const CLIENT_ID = '13194419555-ns27latjqnb6kpr5q6dr3c0hgl69u8qt.apps.googleusercontent.com';
 const TB = {
   persons: ['id','last','first','middle','gender','birth','bplace','death','dplace','phone','address','job','edu','bio','notes','source','photo','pm','ctype','upd','del'],
   marriages: ['id','a','b','status','date','place','note','upd','del'],
