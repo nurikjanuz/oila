@@ -198,7 +198,7 @@ function rTree(){
   const seen=new Set(),hasPar=p=>{const m=MB[p.pm];return m&&((m.a&&PB[m.a])||(m.b&&PB[m.b]))};
   function lay(p){seen.add(p.id);const sp=[],ks=[];let all=0;
     mOf(p.id).forEach(m=>{const s=PB[m.a===p.id?m.b:m.a];let sc=null;if(s&&!seen.has(s.id)&&!hasPar(s)){seen.add(s.id);sc=s}sp.push({m,s:sc});
-      P.forEach(c=>{if(c.pm===m.id&&!seen.has(c.id)){all++;if(COL.has(p.id))return;ks.push({m,n:lay(c)})}})});
+      P.forEach(c=>{if(c.pm===m.id&&!seen.has(c.id)){all++;const n=lay(c);if(!COL.has(p.id))ks.push({m,n})}})});
     const ns=sp.filter(z=>z.s).length,uw=(1+ns)*CW+ns*SG,kw=ks.reduce((a,k)=>a+k.n.w,0)+GX*Math.max(0,ks.length-1);
     return{p,sp,ks,all,uw,kw,w:Math.max(uw,kw)}}
   const R=[];P.forEach(p=>{if(!hasPar(p)&&!seen.has(p.id))R.push(lay(p))});P.forEach(p=>{if(!seen.has(p.id))R.push(lay(p))});
